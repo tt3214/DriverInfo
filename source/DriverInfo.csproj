@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>DriverInfo</AssemblyName>
+    <RootNamespace>DriverInfo</RootNamespace>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>Driver Information</Product>
+    <Description>Lists the device drivers on this PC, flags devices with problems and exports the list.</Description>
+  </PropertyGroup>
+  <Import Project="..\shared\Utility.props" />
+  <ItemGroup>
+    <Reference Include="System.Management" />
+  </ItemGroup>
+</Project>
